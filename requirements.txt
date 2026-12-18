@@ -1,6 +1,6 @@
 requests==2.34.2
 PyYAML==6.0.4
 pywebpush==2.5.0
-cryptography==50.0.2
+cryptography==51.0.1
 google-genai==3.6.1
 curl_cffi==0.17.0
